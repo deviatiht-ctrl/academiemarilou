@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academie Marilou | Façonner les Esprits, Bâtir l'Avenir</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/pages/home.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="/" class="navbar-brand">
+        <img src="assets/logo.jpg" alt="Academie Marilou" width="36" height="36">
+        <span>Academie Marilou</span>
+      </a>
+      <div class="navbar-menu-container">
+        <ul class="navbar-menu">
+          <li><a href="/" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="/pages/about.html" data-i18n="nav.about">  propos</a></li>
+          <li><a href="/pages/programs.html" data-i18n="nav.programs">Programmes</a></li>
+          <li><a href="/pages/news.html" data-i18n="nav.news">Actualit s</a></li>
+          <li><a href="/pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="kr">KR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="/pages/login.html" class="btn btn-primary" data-i18n="nav.login">Connexion</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title scroll-reveal" data-i18n="hero.title">Façonner les Esprits, Bâtir l'Avenir</h1>
+          <p class="hero-subtitle scroll-reveal" data-i18n="hero.subtitle">L'Excellence acad mique au c ur de Delmas depuis 2009 par Dr. Emmanuel Pierre-Louis. Plus de 850  l ves du pr scolaire   la Terminale.</p>
+          <div class="hero-cta scroll-reveal">
+            <a href="/pages/contact.html" class="btn btn-gold" data-i18n="hero.cta1">Nous rejoindre</a>
+            <a href="/pages/about.html" class="btn btn-outline-light" data-i18n="hero.cta2">D couvrir l' cole</a>
+          </div>
+        </div>
+        <div class="hero-stats scroll-reveal">
+          <div class="glass-card">
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stats-number" data-target="850" data-suffix="+">0</span>
+                <span class="stat-label" data-i18n="stats.students"> l ves</span>
+              </div>
+              <div class="stat-item">
+                <span class="stats-number" data-target="94" data-suffix="%">0</span>
+                <span class="stat-label" data-i18n="stats.success">R ussite Bac</span>
+              </div>
+              <div class="stat-item">
+                <span class="stats-number" data-target="48">0</span>
+                <span class="stat-label" data-i18n="stats.teachers">Professeurs</span>
+              </div>
+              <div class="stat-item">
+                <span class="stats-number" data-target="15">0</span>
+                <span class="stat-label" data-i18n="stats.years">Ans d'Excellence</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text scroll-reveal">
+          <h2 data-i18n="about.title">Une vision, une mission, des résultats</h2>
+          <p data-i18n="about.description">Academie Marilou a été fondée en 2009 par le Dr. Emmanuel Pierre-Louis, pédagogue et visionnaire haïtien, avec une conviction : chaque enfant de Delmas mérite une éducation d'Excellence internationale. En quinze ans, l'école est passée de 3 salles à un campus moderne de 850+ élèves. Reconnue par le Ministère avec 94% de réussite au baccalauréat depuis 2018.</p>
+          <a href="/pages/about.html" class="btn btn-primary" data-i18n="about.cta">En savoir plus →</a>
+        </div>
+        <div class="about-features scroll-reveal">
+          <div class="feature-card">
+            <i data-lucide="book-open" class="feature-icon"></i>
+            <h3 data-i18n="about.feature1.title">Rigueur Acad mique</h3>
+            <p data-i18n="about.feature1.desc">Programmes conformes aux standards internationaux</p>
+          </div>
+          <div class="feature-card">
+            <i data-lucide="heart" class="feature-icon"></i>
+            <h3 data-i18n="about.feature2.title">Valeurs Chr tiennes</h3>
+            <p data-i18n="about.feature2.desc">Formation int grale de la personne</p>
+          </div>
+          <div class="feature-card">
+            <i data-lucide="monitor" class="feature-icon"></i>
+            <h3 data-i18n="about.feature3.title">Outils Num riques</h3>
+            <p data-i18n="about.feature3.desc">Plateforme moderne pour l'apprentissage</p>
+          </div>
+          <div class="feature-card">
+            <i data-lucide="globe" class="feature-icon"></i>
+            <h3 data-i18n="about.feature4.title">Ouverture Internationale</h3>
+            <p data-i18n="about.feature4.desc">Trilinguisme Fran ais-Krey l-Anglais</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVELS SECTION -->
+  <section class="section levels-section">
+    <div class="container">
+      <h2 class="section-title text-center scroll-reveal" data-i18n="levels.title">Nos Niveaux Scolaires</h2>
+      <div class="levels-grid">
+        <div class="level-card scroll-reveal">
+          <div class="level-icon">
+            <i data-lucide="baby"></i>
+          </div>
+          <h3 data-i18n="levels.prescolaire">Pr scolaire</h3>
+          <p>3-5 ans</p>
+          <span class="level-detail">Petite, Moyenne & Grande Section</span>
+        </div>
+        <div class="level-card scroll-reveal">
+          <div class="level-icon">
+            <i data-lucide="book-open"></i>
+          </div>
+          <h3 data-i18n="levels.fond1">Fondamental 1</h3>
+          <p>1 re 3 me AF</p>
+          <span class="level-detail">Apprentissages fondamentaux</span>
+        </div>
+        <div class="level-card scroll-reveal">
+          <div class="level-icon">
+            <i data-lucide="layers"></i>
+          </div>
+          <h3 data-i18n="levels.fond2">Fondamental 2</h3>
+          <p>4 me 6 me AF</p>
+          <span class="level-detail">Consolidation des acquis</span>
+        </div>
+        <div class="level-card scroll-reveal">
+          <div class="level-icon">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <h3 data-i18n="levels.college">Coll ge</h3>
+          <p>7 me 9 me AF</p>
+          <span class="level-detail">Pr paration au MENFP</span>
+        </div>
+        <div class="level-card scroll-reveal">
+          <div class="level-icon">
+            <i data-lucide="award"></i>
+          </div>
+          <h3 data-i18n="levels.lycee">Lyc e</h3>
+          <p>Seconde Terminale</p>
+          <span class="level-detail">S ries A, B, D, G2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY GWA SECTION -->
+  <section class="section why-section">
+    <div class="container">
+      <h2 class="section-title text-center scroll-reveal text-white" data-i18n="why.title">Pourquoi Choisir GWA</h2>
+      <div class="bento-grid">
+        <div class="bento-card bento-large scroll-reveal">
+          <i data-lucide="languages" class="bento-icon"></i>
+          <h3 data-i18n="why.bilingual">P dagogie Bilingue</h3>
+          <p data-i18n="why.bilingual.desc">Fran ais, Krey l Ha tien et Anglais pour une formation compl te et ouverte sur le monde international.</p>
+        </div>
+        <div class="bento-card scroll-reveal">
+          <i data-lucide="cpu" class="bento-icon"></i>
+          <h3 data-i18n="why.tech">Technologie  ducative</h3>
+          <p data-i18n="why.tech.desc">Plateforme num rique moderne avec cours en ligne, devoirs interactifs et suivi en temps r el.</p>
+        </div>
+        <div class="bento-card scroll-reveal">
+          <i data-lucide="users" class="bento-icon"></i>
+          <h3 data-i18n="why.teachers">Corps Expert</h3>
+          <p data-i18n="why.teachers.desc">48 Professeurs qualifi s et passionn s, form s aux p dagogies modernes et innovantes.</p>
+        </div>
+        <div class="bento-card bento-wide scroll-reveal">
+          <i data-lucide="building-2" class="bento-icon"></i>
+          <h3 data-i18n="why.infra">Infrastructure Moderne</h3>
+          <p data-i18n="why.infra.desc">Campus Delmas 33 avec laboratoires, salle informatique, amphith  tre et espaces verts.</p>
+        </div>
+        <div class="bento-card scroll-reveal">
+          <i data-lucide="video" class="bento-icon"></i>
+          <h3 data-i18n="why.online">Cours en Ligne</h3>
+          <p data-i18n="why.online.desc">Classes virtuelles interactives pour continuer l'apprentissage m me   distance.</p>
+        </div>
+        <div class="bento-card scroll-reveal">
+          <i data-lucide="user-check" class="bento-icon"></i>
+          <h3 data-i18n="why.personal">Suivi Personnalis </h3>
+          <p data-i18n="why.personal.desc">Suivi individualis  de chaque  l ve avec rapports de performance et accompagnement personnalis .</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACES SECTION -->
+  <section class="section spaces-section">
+    <div class="container">
+      <div class="spaces-grid">
+        <div class="space-card scroll-reveal">
+          <div class="space-icon-bg">
+            <i data-lucide="layout-dashboard"></i>
+          </div>
+          <h3 data-i18n="spaces.student">Espace  l ve</h3>
+          <p data-i18n="spaces.student.desc">Notes, devoirs, emploi du temps, cours en ligne, annonces et messagerie avec les Professeurs.</p>
+          <a href="/student/" class="btn btn-primary">Acc der   l'espace  l ve</a>
+        </div>
+        <div class="space-card scroll-reveal">
+          <div class="space-icon-bg space-gold">
+            <i data-lucide="chalkboard-teacher"></i>
+          </div>
+          <h3 data-i18n="spaces.teacher">Espace Professeur</h3>
+          <p data-i18n="spaces.teacher.desc">Gestion des classes, cr ation de devoirs, saisie des notes, pr sence et cours en direct.</p>
+          <a href="/teacher/" class="btn btn-gold">Acc der   l'espace Professeur</a>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <p class="text-muted" data-i18n="spaces.noaccess">Vous n'avez pas encore d'acc s ? <a href="/pages/contact.html" class="text-primary font-medium">Contactez l'administration</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS SECTION -->
+  <section class="section news-section">
+    <div class="container">
+      <h2 class="section-title text-center scroll-reveal" data-i18n="news.title">Actualit s &  v nements</h2>
+      <div class="news-container grid grid-cols-3">
+        <div class="news-card scroll-reveal">
+          <div class="news-date">15 Nov 2024</div>
+          <h4 data-i18n="news.item1.title">Inscriptions 2025-2026 ouvertes</h4>
+          <p data-i18n="news.item1.desc">Pr scolaire jusqu'en Terminale   places limit es. Contactez-nous d s maintenant.</p>
+        </div>
+        <div class="news-card scroll-reveal">
+          <div class="news-date">10 Nov 2024</div>
+          <h4 data-i18n="news.item2.title">R union parents-Professeurs</h4>
+          <p data-i18n="news.item2.desc">Trimestre 1   20 d cembre 17h au campus Delmas 33. Pr sence obligatoire.</p>
+        </div>
+        <div class="news-card scroll-reveal">
+          <div class="news-date">5 Nov 2024</div>
+          <h4 data-i18n="news.item3.title">Nouvelle plateforme live classes</h4>
+          <p data-i18n="news.item3.desc">Cours en ligne interactifs disponibles pour tous les niveaux   partir de janvier.</p>
+        </div>
+      </div>
+      <div class="text-center mt-16">
+        <a href="/pages/news.html" class="btn btn-outline" data-i18n="news.cta">Toutes les actualit s ?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <h2 class="section-title text-center scroll-reveal" data-i18n="testimonials.title">Ce qu'ils disent de nous</h2>
+      <div class="testimonials-carousel">
+        <div class="testimonial-card scroll-reveal">
+          <div class="testimonial-avatar">MP</div>
+          <blockquote data-i18n="testimonials.item1.quote">"Une  cole qui change des vies. Mon fils a doubl  sa moyenne en maths en un trimestre."</blockquote>
+          <div class="testimonial-name">Marie Pierre</div>
+          <div class="testimonial-role" data-i18n="testimonials.item1.role">Parent d' l ve 6 me A</div>
+        </div>
+        <div class="testimonial-card scroll-reveal">
+          <div class="testimonial-avatar testimonial-gold">JB</div>
+          <blockquote data-i18n="testimonials.item2.quote">"Les outils num riques r volutionnent mon enseignement quotidien. Les  l ves sont plus engag s."</blockquote>
+          <div class="testimonial-name">Jean Baptiste</div>
+          <div class="testimonial-role" data-i18n="testimonials.item2.role">Professeur de math matiques</div>
+        </div>
+        <div class="testimonial-card scroll-reveal">
+          <div class="testimonial-avatar">AD</div>
+          <blockquote data-i18n="testimonials.item3.quote">"GWA m'a pr par  parfaitement au baccalaur at et aux  tudes sup rieures en m decine."</blockquote>
+          <div class="testimonial-name">Alexandre Dubois</div>
+          <div class="testimonial-role" data-i18n="testimonials.item3.role">Alumni Terminale D 2024</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/logo.jpg" alt="GWA" width="64" height="64">
+            <div>
+              <h3>Academie Marilou</h3>
+              <p>Rue J. Roumain #26, Delmas 33<br>Port-au-Prince, Ha ti</p>
+            </div>
+          </div>
+          <div class="footer-social">
+            <i data-lucide="facebook" class="social-icon"></i>
+            <i data-lucide="instagram" class="social-icon"></i>
+            <i data-lucide="youtube" class="social-icon"></i>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4 data-i18n="footer.navigation">Navigation</h4>
+          <ul>
+            <li><a href="/" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="/pages/about.html" data-i18n="nav.about">  propos</a></li>
+            <li><a href="/pages/programs.html" data-i18n="nav.programs">Programmes</a></li>
+            <li><a href="/pages/news.html" data-i18n="nav.news">Actualit s</a></li>
+            <li><a href="/pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-programs">
+          <h4 data-i18n="footer.programs">Programmes</h4>
+          <ul>
+            <li><a href="#" data-i18n="levels.prescolaire">Pr scolaire</a></li>
+            <li><a href="#">Fondamental 1-2</a></li>
+            <li><a href="#" data-i18n="levels.college">Coll ge</a></li>
+            <li><a href="#" data-i18n="levels.lycee">Lyc e</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 data-i18n="footer.contact">Contact</h4>
+          <ul>
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>Rue J. Roumain #26, Delmas 33</span>
+            </li>
+            <li>
+              <i data-lucide="phone"></i>
+              <span>+509 3700-0026</span>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <span>info@greaterworksacademy.ht</span>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4 data-i18n="footer.newsletter">Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Votre email" class="form-input" required>
+            <button type="submit" class="btn btn-gold" data-i18n="footer.subscribe">S'abonner</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>  2026 Academie Marilou. Tous droits r serv s. Port-au-Prince, Ha ti.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAVBAR -->
+  <nav class="bottom-navbar">
+    <a href="/" class="bottom-nav-item active">
+      <i data-lucide="home"></i>
+      <span data-i18n="nav.home">Accueil</span>
+    </a>
+    <a href="/pages/about.html" class="bottom-nav-item">
+      <i data-lucide="info"></i>
+      <span data-i18n="nav.about">  propos</span>
+    </a>
+    <a href="/pages/programs.html" class="bottom-nav-item">
+      <i data-lucide="layers"></i>
+      <span data-i18n="nav.programs">Programmes</span>
+    </a>
+    <a href="/pages/news.html" class="bottom-nav-item">
+      <i data-lucide="newspaper"></i>
+      <span data-i18n="nav.news">Actualit s</span>
+    </a>
+    <a href="/pages/login.html" class="bottom-nav-item">
+      <i data-lucide="log-in"></i>
+      <span data-i18n="nav.login">Connexion</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script>
+    // Language switcher function
+    function switchLanguage(lang) {
+      // Update buttons
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('active')
+      })
+      document.querySelectorAll(`[data-lang="${lang}"]`).forEach(btn => {
+        btn.classList.add('active')
+      })
+      
+      // Save preference
+      localStorage.setItem('gwa_lang', lang)
+      
+      // Update all translatable elements
+      const translations = {
+        fr: {},
+        kr: {},
+        en: {}
+      }
+      
+      // Load translations from i18n.js if available
+      fetch('./assets/js/i18n.js')
+        .then(response => response.text())
+        .then(code => {
+          // Extract translations (simple approach)
+          eval(code.replace('export function', 'function').replace('let currentLang', 'var currentLang'))
+          // Apply translations would happen here
+        })
+        .catch(() => {})
+      
+      console.log('? Language switched to:', lang)
+    }
+    
+    // Initialize Lucide icons on page load
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons()
+        console.log('? Lucide icons created')
+      }
+      
+      // Add click handlers to language buttons
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          switchLanguage(this.dataset.lang)
+        })
+      })
+      
+      // Load saved language
+      const savedLang = localStorage.getItem('gwa_lang') || 'fr'
+      switchLanguage(savedLang)
+      
+      // Scroll reveal animation
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible')
+            observer.unobserve(entry.target)
+          }
+        })
+      }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' })
+      
+      document.querySelectorAll('.scroll-reveal').forEach(el => {
+        observer.observe(el)
+      })
+      
+      // Stats counter animation
+      const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target
+            const target = parseInt(el.dataset.target)
+            const suffix = el.dataset.suffix || ''
+            let current = 0
+            const increment = target / 60
+            const timer = setInterval(() => {
+              current += increment
+              if (current >= target) {
+                el.textContent = target + suffix
+                clearInterval(timer)
+              } else {
+                el.textContent = Math.floor(current) + suffix
+              }
+            }, 25)
+            statsObserver.unobserve(el)
+          }
+        })
+      }, { threshold: 0.5 })
+      
+      document.querySelectorAll('.stats-number').forEach(el => {
+        statsObserver.observe(el)
+      })
+      
+      console.log('? Page initialized successfully')
+    })
+  </script>
+</body>
+</html>

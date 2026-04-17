@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programmes | Academie Marilou</title>
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/navbar.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/pages/programs.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="../" class="navbar-brand">
+        <img src="../assets/logo.jpg" alt="Academie Marilou" width="36" height="36">
+        <span>Academie Marilou</span>
+      </a>
+      <div class="navbar-menu-container">
+        <ul class="navbar-menu">
+          <li><a href="../" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">  propos</a></li>
+          <li><a href="programs.html" class="active" data-i18n="nav.programs">Programmes</a></li>
+          <li><a href="news.html" data-i18n="nav.news">Actualit s</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="kr">KR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="login.html" class="btn btn-primary" data-i18n="nav.login">Connexion</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="programs-hero">
+    <div class="container">
+      <div class="programs-hero-content">
+        <h1 class="scroll-reveal">Nos Programmes Scolaires</h1>
+        <p class="scroll-reveal">Du pr scolaire   la Terminale, des parcours adapt s   chaque cycle d'apprentissage pour une  ducation d'Excellence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS GRID -->
+  <section class="section programs-section">
+    <div class="container">
+      <div class="programs-grid">
+        <!-- Pr scolaire -->
+        <div class="program-card scroll-reveal">
+          <div class="program-icon">
+            <i data-lucide="baby"></i>
+          </div>
+          <h3>Pr scolaire</h3>
+          <p class="program-age">3-5 ans</p>
+          <ul class="program-features">
+            <li><i data-lucide="check-circle"></i> Petite, Moyenne & Grande Section</li>
+            <li><i data-lucide="check-circle"></i>  veil aux lettres et chiffres</li>
+            <li><i data-lucide="check-circle"></i> Psychomotricit  et motricit  fine</li>
+            <li><i data-lucide="check-circle"></i> Activit s cr atives et jeux  ducatifs</li>
+          </ul>
+          <div class="program-price">
+            <span class="price-amount">75,000 HTG</span>
+            <span class="price-note">/ann e + inscription 15,000 HTG</span>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-full">S'inscrire</a>
+        </div>
+
+        <!-- Fondamental 1 -->
+        <div class="program-card scroll-reveal">
+          <div class="program-icon">
+            <i data-lucide="book-open"></i>
+          </div>
+          <h3>Fondamental 1</h3>
+          <p class="program-age">1 re 3 me AF</p>
+          <ul class="program-features">
+            <li><i data-lucide="check-circle"></i> Lecture,  criture, calcul</li>
+            <li><i data-lucide="check-circle"></i> Sciences naturelles</li>
+            <li><i data-lucide="check-circle"></i>  ducation artistique</li>
+            <li><i data-lucide="check-circle"></i> Initiation informatique</li>
+          </ul>
+          <div class="program-price">
+            <span class="price-amount">95,000 HTG</span>
+            <span class="price-note">/ann e + inscription 20,000 HTG</span>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-full">S'inscrire</a>
+        </div>
+
+        <!-- Fondamental 2 -->
+        <div class="program-card scroll-reveal">
+          <div class="program-icon">
+            <i data-lucide="layers"></i>
+          </div>
+          <h3>Fondamental 2</h3>
+          <p class="program-age">4 me 6 me AF</p>
+          <ul class="program-features">
+            <li><i data-lucide="check-circle"></i> Math matiques avanc es</li>
+            <li><i data-lucide="check-circle"></i> Fran ais et litt rature</li>
+            <li><i data-lucide="check-circle"></i> Sciences et g ographie</li>
+            <li><i data-lucide="check-circle"></i> Anglais intensif</li>
+          </ul>
+          <div class="program-price">
+            <span class="price-amount">110,000 HTG</span>
+            <span class="price-note">/ann e + inscription 25,000 HTG</span>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-full">S'inscrire</a>
+        </div>
+
+        <!-- Coll ge -->
+        <div class="program-card scroll-reveal">
+          <div class="program-icon">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <h3>Coll ge</h3>
+          <p class="program-age">7 me 9 me AF</p>
+          <ul class="program-features">
+            <li><i data-lucide="check-circle"></i> Pr paration au MENFP</li>
+            <li><i data-lucide="check-circle"></i> Physique-chimie</li>
+            <li><i data-lucide="check-circle"></i> Histoire et g ographie</li>
+            <li><i data-lucide="check-circle"></i> Projets scientifiques</li>
+          </ul>
+          <div class="program-price">
+            <span class="price-amount">125,000 HTG</span>
+            <span class="price-note">/ann e + inscription 30,000 HTG</span>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-full">S'inscrire</a>
+        </div>
+
+        <!-- Lyc e -->
+        <div class="program-card scroll-reveal">
+          <div class="program-icon">
+            <i data-lucide="award"></i>
+          </div>
+          <h3>Lyc e</h3>
+          <p class="program-age">Seconde Terminale</p>
+          <ul class="program-features">
+            <li><i data-lucide="check-circle"></i> S ries A, B, D, G2</li>
+            <li><i data-lucide="check-circle"></i> Pr paration au baccalaur at</li>
+            <li><i data-lucide="check-circle"></i> Orientation universitaire</li>
+            <li><i data-lucide="check-circle"></i> 94% de r ussite</li>
+          </ul>
+          <div class="program-price">
+            <span class="price-amount">140,000 HTG</span>
+            <span class="price-note">/ann e + inscription 35,000 HTG</span>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-full">S'inscrire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section programs-cta">
+    <div class="container">
+      <div class="cta-content text-center">
+        <h2 class="scroll-reveal">Inscriptions Ouvertes 2025-2026</h2>
+        <p class="scroll-reveal">Places limit es pour tous les niveaux. Contactez-nous d s maintenant pour r server la place de votre enfant.</p>
+        <div class="cta-buttons scroll-reveal">
+          <a href="contact.html" class="btn btn-gold">Prendre Rendez-vous</a>
+          <a href="tel:+50937000026" class="btn btn-outline-dark">
+            <i data-lucide="phone"></i>
+            +509 3700-0026
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="../assets/logo.jpg" alt="GWA" width="64" height="64">
+            <div>
+              <h3>Academie Marilou</h3>
+              <p>Rue J. Roumain #26, Delmas 33<br>Port-au-Prince, Ha ti</p>
+            </div>
+          </div>
+          <div class="footer-social">
+            <i data-lucide="facebook" class="social-icon"></i>
+            <i data-lucide="instagram" class="social-icon"></i>
+            <i data-lucide="youtube" class="social-icon"></i>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="../">Accueil</a></li>
+            <li><a href="about.html">  propos</a></li>
+            <li><a href="programs.html">Programmes</a></li>
+            <li><a href="news.html">Actualit s</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-programs">
+          <h4>Programmes</h4>
+          <ul>
+            <li><a href="#">Pr scolaire</a></li>
+            <li><a href="#">Fondamental 1-2</a></li>
+            <li><a href="#">Coll ge</a></li>
+            <li><a href="#">Lyc e</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>Rue J. Roumain #26, Delmas 33</span>
+            </li>
+            <li>
+              <i data-lucide="phone"></i>
+              <span>+509 3700-0026</span>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <span>info@greaterworksacademy.ht</span>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Votre email" class="form-input" required>
+            <button type="submit" class="btn btn-gold">S'abonner</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>  2026 Academie Marilou. Tous droits r serv s. Port-au-Prince, Ha ti.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAVBAR -->
+  <nav class="bottom-navbar">
+    <a href="../" class="bottom-nav-item">
+      <i data-lucide="home"></i>
+      <span>Accueil</span>
+    </a>
+    <a href="about.html" class="bottom-nav-item">
+      <i data-lucide="info"></i>
+      <span>  propos</span>
+    </a>
+    <a href="programs.html" class="bottom-nav-item active">
+      <i data-lucide="layers"></i>
+      <span>Programmes</span>
+    </a>
+    <a href="news.html" class="bottom-nav-item">
+      <i data-lucide="newspaper"></i>
+      <span>Actualit s</span>
+    </a>
+    <a href="contact.html" class="bottom-nav-item">
+      <i data-lucide="mail"></i>
+      <span>Contact</span>
+    </a>
+  </nav>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons()
+        console.log('? Lucide icons created')
+      }
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible')
+            observer.unobserve(entry.target)
+          }
+        })
+      }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' })
+      
+      document.querySelectorAll('.scroll-reveal').forEach(el => {
+        observer.observe(el)
+      })
+      
+      console.log('? Programs page initialized')
+    })
+  </script>
+</body>
+</html>
